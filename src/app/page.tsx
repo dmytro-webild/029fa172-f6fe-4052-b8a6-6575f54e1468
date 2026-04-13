@@ -73,7 +73,7 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/blurred-illuminated-wooden-hall_1203-1265.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/blurred-illuminated-wooden-hall_1203-1265.jpg?_wi=1",
           imageAlt: "Pure Clinic Aesthetic Interior",
         },
         {
@@ -178,7 +178,7 @@ export default function LandingPage() {
           quote: "I've had a few treatments and I can't recommend them enough. Professional and super friendly!",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-sensual-blond-female-black-dress_613910-10522.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/blurred-illuminated-wooden-hall_1203-1265.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/blurred-illuminated-wooden-hall_1203-1265.jpg?_wi=2",
           imageAlt: "smiling woman happy aesthetic treatment result",
         },
         {
